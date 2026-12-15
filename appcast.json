@@ -1,0 +1,10 @@
+{
+  "version": "3.4.0",
+  "build": 33,
+  "minimumSystemVersion": "13.0",
+  "publishedAt": "2026-12-15T20:00:00Z",
+  "downloadURL": "https://github.com/Zacattackjuice/MacNinja-Releases/releases/download/v3.4.0/MacNinja-3.4.0.zip",
+  "sha256": "",
+  "notes": "Initial MacNinja release.",
+  "notesURL": "https://github.com/Zacattackjuice/MacNinja-Releases/releases/tag/v3.4.0"
+}
