@@ -1,10 +1,10 @@
 {
   "version": "3.4.0",
-  "build": 33,
+  "build": 34,
   "minimumSystemVersion": "13.0",
-  "publishedAt": "2026-12-15T20:00:00Z",
+  "publishedAt": "2026-12-15T21:46:58Z",
   "downloadURL": "https://github.com/Zacattackjuice/MacNinja-Releases/releases/download/v3.4.0/MacNinja-3.4.0.zip",
-  "sha256": "",
-  "notes": "Initial MacNinja release.",
+  "sha256": "f0e0ca074baae9b0d47df2dc09f8247e9dc14807378ddfd34870683bff1cdad0",
+  "notes": "First public MacNinja release (3.4.0). This build is not notarized yet: if macOS blocks the first launch, right-click MacNinja in Applications and choose Open, or run: xattr -dr com.apple.quarantine /Applications/MacNinja.app",
   "notesURL": "https://github.com/Zacattackjuice/MacNinja-Releases/releases/tag/v3.4.0"
 }
