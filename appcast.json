@@ -1,10 +1,10 @@
 {
-  "version": "3.4.0",
-  "build": 34,
+  "version": "3.4.1",
+  "build": 35,
   "minimumSystemVersion": "13.0",
-  "publishedAt": "2026-12-15T21:46:58Z",
-  "downloadURL": "https://github.com/Zacattackjuice/MacNinja-Releases/releases/download/v3.4.0/MacNinja-3.4.0.zip",
-  "sha256": "f0e0ca074baae9b0d47df2dc09f8247e9dc14807378ddfd34870683bff1cdad0",
-  "notes": "First public MacNinja release (3.4.0). This build is not notarized yet: if macOS blocks the first launch, right-click MacNinja in Applications and choose Open, or run: xattr -dr com.apple.quarantine /Applications/MacNinja.app",
-  "notesURL": "https://github.com/Zacattackjuice/MacNinja-Releases/releases/tag/v3.4.0"
+  "publishedAt": "2026-12-16T19:53:50Z",
+  "downloadURL": "https://github.com/Zacattackjuice/MacNinja-Releases/releases/download/v3.4.1/MacNinja-3.4.1.zip",
+  "sha256": "8ee3c24cc707070df610286a1c6acd3bea88cc9fb7840a15364ffc92e489f675",
+  "notes": "MacNinja 3.4.1 \u2014 final logo branding\n\n- New blue-violet tiled MacNinja app icon.\n- Tile-less ninja mark in Onboarding, Overview, Settings and the menu-bar monitor.\n\nThis is an unsigned/ad-hoc build (no paid Apple Developer ID). On first launch, right-click MacNinja.app \u2192 Open, or run:\nxattr -dr com.apple.quarantine /Applications/MacNinja.app\nUpdates installed from inside the app are quarantine-free.",
+  "notesURL": "https://github.com/Zacattackjuice/MacNinja-Releases/releases/tag/v3.4.1"
 }
