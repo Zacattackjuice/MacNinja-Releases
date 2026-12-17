@@ -1,10 +1,10 @@
 {
-  "version": "3.4.2",
-  "build": 36,
+  "version": "3.5.0",
+  "build": 37,
   "minimumSystemVersion": "13.0",
-  "publishedAt": "2026-12-16T20:01:41Z",
-  "downloadURL": "https://github.com/Zacattackjuice/MacNinja-Releases/releases/download/v3.4.2/MacNinja-3.4.2.zip",
-  "sha256": "fd368cc898c0c926dfe906b5cede62be60dbb6e4dbbfc68e4ba96b7ea1f53835",
-  "notes": "MacNinja 3.4.2\n\n- Fixes the stale Dock app tile after in-app updates: the updater now refreshes Launch Services and restarts Dock so the new logo appears immediately.\n\nThis is an unsigned/ad-hoc build (no paid Apple Developer ID). On first launch, right-click MacNinja.app \u2192 Open, or run:\nxattr -dr com.apple.quarantine /Applications/MacNinja.app\nUpdates installed from inside the app are quarantine-free.",
-  "notesURL": "https://github.com/Zacattackjuice/MacNinja-Releases/releases/tag/v3.4.2"
+  "publishedAt": "2026-12-17T00:13:51Z",
+  "downloadURL": "https://github.com/Zacattackjuice/MacNinja-Releases/releases/download/v3.5.0/MacNinja-3.5.0.zip",
+  "sha256": "38cbca95ee4807b906c01efe2dc31ddfcf97a596c65a0fa51519f45c00c6e0b7",
+  "notes": "MacNinja 3.5.0\n\nHighlights\n- New menu-bar tray panel: storage, battery health, memory-hungry apps to quit, CPU, Wi-Fi throughput, Speed Test shortcut and scan schedule. Closing the window now keeps MacNinja running from the menu bar without a Dock icon.\n- New Speed Test tool (My Tools) measuring ping, download and upload against Cloudflare's edge network.\n- New Web Connections section under Care, integrating PureFence (MIT): live connections, rules, blocklists and profiles, plus optional host-wide blocking through /etc/hosts and a macOS pf anchor after administrator approval.\n- New Apple Intelligence removal tool (My Tools and featured on Overview), integrating the Apple Intelligence part of RemoveMacAI (MIT, with pared MIT attribution). Requires macOS 15.1 or later; it installs a configuration profile you approve in System Settings and asks Apple's asset service to delete downloaded Apple Intelligence models.\n- New ninja menu-bar status icon from the MacNinja template.\n- Reskinned Speed Test round CTA, lighter tray cards, window extends flush to the menu bar, and numerous UI polish fixes.\n- Third-party MIT notices (PureMac, PureFence, RemoveMacAI, pared, Phosphor Icons) and a full warranty/liability disclaimer are bundled in the app under Settings > About > Third-Party Notices & Disclaimer and in the public release repository.\n\nUnsigned / ad-hoc build (no paid Apple Developer ID)\nOn first launch, right-click MacNinja.app and choose Open, or run:\n  xattr -dr com.apple.quarantine /Applications/MacNinja.app\nVerify the SHA-256 checksum in appcast.json before installing. Updates installed from inside the app are quarantine-free.\n\nMacNinja is provided \"as is\", without warranty of any kind, express or implied. Use it at your own risk. To the maximum extent permitted by law, the authors and contributors are not liable for any claim, damages or other liability arising from the software or its use. Not affiliated with, endorsed by or sponsored by Apple Inc., PureMac, PureFence, RemoveMacAI, pared or Phosphor Icons. Apple, macOS, Apple Intelligence, Siri and other Apple marks are trademarks of Apple Inc. Third-party MIT notices: https://github.com/Zacattackjuice/MacNinja-Releases/blob/main/THIRD-PARTY-NOTICES.txt \u00b7 Disclaimer: https://github.com/Zacattackjuice/MacNinja-Releases/blob/main/DISCLAIMER.md",
+  "notesURL": "https://github.com/Zacattackjuice/MacNinja-Releases/releases/tag/v3.5.0"
 }
