@@ -1,11 +1,13 @@
 MacNinja — Third-Party Notices, Licences & Disclaimer
 ======================================================
 
-MacNinja is a free, source-available reskin/fork of PureMac. It bundles or
+MacNinja is a free, open-source reskin/fork of PureMac. It bundles or
 adapts the open-source components listed below. Each is distributed under the
 MIT License, whose full copyright and permission notice is reproduced here as
-required. The software is provided "AS IS", without warranty of any kind; see
-the Disclaimer at the end of this file.
+required. The MacNinja reskin (presentation layer, assets and documentation) is
+copyright the MacNinja contributors under the same MIT terms. The software is
+provided "AS IS", without warranty of any kind; see the Disclaimer at the end
+of this file.
 
 MacNinja is NOT affiliated with, endorsed by, or sponsored by Apple Inc.,
 PureMac, PureFence, RemoveMacAI, pared or Phosphor Icons. Apple, macOS, Apple
@@ -39,7 +41,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-MacNinja reskin (presentation layer, assets and documentation) copyright the MacNinja contributors, under the same MIT terms above.
 
 
 2. PureFence (Web Connections — rule store, matcher, live monitor, blocklists)
