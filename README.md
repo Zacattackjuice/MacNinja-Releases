@@ -1,8 +1,9 @@
 # MacNinja Releases
 
-Public release channel for **MacNinja**, a free, source-available Mac care app
+Public release channel for **MacNinja**, a free, open-source (MIT) Mac care app
 reskin/fork of [PureMac](https://github.com/momenbasel/PureMac). The source
-repository is private; this repository contains only:
+code lives at [Zacattackjuice/MacNinja](https://github.com/Zacattackjuice/MacNinja);
+this repository contains only:
 
 - `appcast.json` — the update feed the app reads.
 - Release assets (ZIP builds of `MacNinja.app`).
